@@ -1,0 +1,41 @@
+
+body{
+    background-color: rebeccapurple;
+}
+.class2{
+    background-color: gray;
+}
+.class3{
+    background-color: darkred;
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+}
+h2{
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: blue;
+}
+h3{
+    font-size: 30px;
+    color: aqua;
+    text-decoration: underline;
+}
+.h3{
+    text-decoration: none;
+}
+p{
+    font-weight: 900;
+    font-size: 20px;
+    color: gold;
+}
+ul{
+    font-weight: 800;
+}
+a{
+    color: aqua;
+}
